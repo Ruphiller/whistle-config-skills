@@ -16,7 +16,7 @@
 ## 文件结构
 
 ```
-whistle-config-skills/
+whistle-config/
 ├── SKILL.md                          # AI Agent 使用的主要指令文件
 ├── README.md                         # 本文件：人类阅读的使用指南
 ├── references/                       # 详细参考文档
@@ -40,10 +40,10 @@ whistle-config-skills/
 
 ### 通过命令调用
 
-在 Claude Code 中使用 `/whistle-config-skills` 命令来触发这个技能：
+在 Claude Code 中使用 `/whistle-config` 命令来触发这个技能：
 
 ```
-/whistle-config-skills
+/whistle-config
 ```
 
 然后描述你的代理需求，例如：
@@ -55,19 +55,19 @@ whistle-config-skills/
 
 **场景 1：本地开发代理**
 ```
-用户: /whistle-config-skills
+用户: /whistle-config
 用户: 我在开发 www.example.com，前端运行在 localhost:3000，API 在远程服务器 192.168.1.100:8080，帮我配置代理
 ```
 
 **场景 2：API Mock**
 ```
-用户: /whistle-config-skills
+用户: /whistle-config
 用户: 我想 mock www.example.com/api/user 返回 {"id":1,"name":"张三"}
 ```
 
 **场景 3：修改响应**
 ```
-用户: /whistle-config-skills
+用户: /whistle-config
 用户: 我需要给 www.example.com 的所有响应添加 CORS 头
 ```
 
@@ -91,7 +91,7 @@ whistle-config-skills/
 `tests/scenarios.md` 包含了多个测试场景，用于评估技能质量。你可以使用 `/evaluating-skills-with-models` 命令来运行这些测试：
 
 ```
-/evaluating-skills-with-models whistle-config-skills
+/evaluating-skills-with-models whistle-config
 ```
 
 这将使用不同模型（sonnet, opus, haiku）执行测试场景，并生成质量评估报告。

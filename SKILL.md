@@ -1,5 +1,5 @@
 ---
-name: whistle-config-skills
+name: whistle-config
 description: 配置 whistle 代理规则，包括静态资源本地代理、API mock、请求修改、调试工具等。当用户需要配置 whistle 规则、设置代理、mock 接口或调试网络请求时使用。
 allowed-tools: "Read Glob"
 ---
